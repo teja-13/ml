@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-slate-950 text-slate-100 font-display antialiased;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(44, 211, 159, 0.22), transparent 45%),
+    radial-gradient(circle at 88% 18%, rgba(245, 158, 11, 0.18), transparent 40%),
+    radial-gradient(circle at 40% 90%, rgba(56, 189, 248, 0.2), transparent 46%),
+    linear-gradient(145deg, #04070d 0%, #0f172a 40%, #111827 100%);
+}
+
+html:not(.dark) body {
+  color: #0f172a;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(44, 211, 159, 0.28), transparent 45%),
+    radial-gradient(circle at 88% 18%, rgba(245, 158, 11, 0.2), transparent 40%),
+    radial-gradient(circle at 40% 90%, rgba(56, 189, 248, 0.22), transparent 46%),
+    linear-gradient(145deg, #f5f8ff 0%, #e6ecf9 45%, #f2fbf6 100%);
+}
+
+.glass {
+  @apply border border-white/20 bg-white/10 backdrop-blur-xl shadow-glass;
+}
+
+html:not(.dark) .glass {
+  @apply border-slate-900/10 bg-white/60;
+}
